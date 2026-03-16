@@ -1,24 +1,40 @@
 # Full Stack AI Fianace Platform with Next JS, Supabase, Tailwind, Prisma, Inngest, ArcJet, Shadcn UI Tutorial 🔥🔥
-## https://youtu.be/egS6fnZAdzk
+# BlinkPay – Fintech Platform
 
-<img width="1470" alt="Screenshot 2024-12-10 at 9 45 45 AM" src="https://github.com/user-attachments/assets/1bc50b85-b421-4122-8ba4-ae68b2b61432">
+BlinkPay is a full-stack fintech web application that allows users to manage digital payments, track transactions, and securely handle financial operations. The platform simulates a modern financial service system with authentication, transaction management, and a user-friendly dashboard.
 
-### Make sure to create a `.env` file with following variables -
+---
 
-```
-DATABASE_URL=
-DIRECT_URL=
+## 🚀 Features
 
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
-NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/onboarding
-NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/onboarding
+- User Authentication (Signup & Login)
+- Secure Password Handling
+- Send and Receive Payments
+- Transaction History
+- Account Balance Tracking
+- Responsive User Dashboard
+- REST API Integration
+- Secure Backend with Authentication Middleware
 
-GEMINI_API_KEY=
+---
 
-RESEND_API_KEY=
+## 🛠️ Tech Stack
 
-ARCJET_KEY=
-```
+### Frontend
+- React.js
+- HTML5
+- CSS3
+- JavaScript
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+- Mongoose
+
+### Other Tools
+- JWT Authentication
+- Postman (API Testing)
+- Git & GitHub
